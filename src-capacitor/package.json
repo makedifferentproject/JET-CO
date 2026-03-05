@@ -1,0 +1,13 @@
+{
+  "name": "jetandco",
+  "version": "2.0.9",
+  "description": "JETANDCO is a Neutral, powerful and transparent tool created in partnership with air operators to boost business aviation industry and professionalize the charter sales.",
+  "author": "Jeremy Riverain <jeremy@sentinellesduweb.com>",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^1.5.0",
+    "@capacitor/cli": "^1.0.0",
+    "@capacitor/core": "^1.0.0",
+    "@capacitor/ios": "^1.4.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "apps": [
+    {
+      "name": "app",
+      "script": "./index.js",
+      "cwd": "./current/dist/ssr",
+      "exec_mode": "cluster",
+      "instances": "max"
+    }
+  ]
+}

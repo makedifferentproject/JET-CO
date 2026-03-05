@@ -1,0 +1,77 @@
+@require 'quasar.variables'
+@require 'transition'
+@require 'typography'
+@require 'colors'
+@require 'form'
+
+
+.q-page
+  margin-bottom 2rem
+
+.jc-card
+  @media screen and (min-width: $breakpoint-xs)
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08)
+    border-radius: 30px
+    background: #fff
+    padding: 40px
+    margin: 25px 0
+  @media screen and (min-width: $breakpoint-md)
+    padding: 20px
+
+
+/**
+ * Custom q-select dialog styling
+ *
+ * White background and darker background to increase contrast, add top margin to make it more visible.
+ */
+.q-select__dialog .q-field--filled .q-field__control
+.q-select__dialog .q-field--filled.q-field--focused .q-field__control:before
+  background transparent
+
+.q-select__dialog
+  margin-top 18%
+  overflow hidden
+  .q-field__bottom
+    margin-bottom 8px
+  @media screen and (min-width: $breakpoint-sm)
+    max-width 560px!important
+
+.q-dialog__inner--right > div, .q-dialog__inner--top > div
+  border-top-right-radius 4px
+
+.q-dialog__inner--left > div, .q-dialog__inner--top > div
+  border-top-left-radius 4px
+
+@media screen and (max-width: $breakpoint-xs)
+  .jc-reserve-action .q-field--auto-height.q-field--dense .q-field__control,
+  .jc-reserve-action .q-field--auto-height.q-field--dense .q-field__native
+    min-height 32px
+
+
+.jc-text-muted
+  color $jc-grey
+
+.jc-aircraft-details
+  padding-left 2rem
+  padding-right 2rem
+  @media screen and (max-width: $breakpoint-xs)
+    padding-left 0.8rem
+    padding-right 0.8rem
+
+.aircraft-more-details-icon
+  position absolute
+  right 7px
+  top 7px
+  z-index 10
+  color #fff
+  background rgba(0,0,0, 0.5)
+  border-radius 4px
+  padding 1px 4px 2px
+  font-size 11px
+  &:hover
+    cursor pointer
+  .q-icon
+    overflow hidden
+
+.q-btn:before
+  box-shadow: none

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">JetAndCo</string>
+    <string name="title_activity_main">JetAndCo</string>
+    <string name="package_name">org.quasar.cordova.app</string>
+    <string name="fileprovider_authority">org.quasar.cordova.app.fileprovider</string>
+
+    <string name="custom_url_scheme">https</string>
+    <string name="custom_url_host">jetandco.com</string>
+</resources>

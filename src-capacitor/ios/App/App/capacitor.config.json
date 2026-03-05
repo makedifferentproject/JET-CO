@@ -1,0 +1,12 @@
+{
+  "appId": "org.quasar.cordova.app",
+  "appName": "JetAndCo",
+  "bundledWebRuntime": false,
+  "npmClient": "yarn",
+  "webDir": "www",
+  "server": {
+    "allowNavigation": [
+      "https://news.jetandco.com/*"
+    ]
+  }
+}

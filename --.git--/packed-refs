@@ -1,0 +1,5 @@
+# pack-refs with: peeled fully-peeled sorted 
+ac9ea9993138ae5b9da371d1cb6117409d356888 refs/remotes/origin/master
+b6f049371eedc64152217879439e9ca86a32fc95 refs/remotes/origin/quasar2
+ee3160309548f6e09dca825320c4408fbd596008 refs/tags/v2.0.0-alpha
+^8da044dff0d5d62ab06875e7df41085959775b51
